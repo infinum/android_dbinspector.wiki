@@ -1,1 +1,1 @@
-Welcome to the android_dbinspector wiki!
+Welcome to the DbInspector wiki!
