@@ -1,37 +1,29 @@
-# 17.05.2021. - 23:59
-## Running time
-3 min 4s
+# 17.05.2021. - 23:00
+## Duration
+14252 ms
 ## Count 
 ### Total
-300
+336
 ### Passed
-280  
+308
 ### Failed
 0
 ### Skipped
-20
+28
 ## Details
 <details>
   <summary>PASSED</summary>
 
-  * Converter tests
-    * Not null value passed
+{passed}
 </details>
 <details>
   <summary>FAILED</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+{failed}
 </details>
 <details>
   <summary>SKIPPED</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+{skipped}
 </details>
+
