@@ -3,17 +3,13 @@
 3 min 4s
 ## Count 
 ### Total
-300  
- 
+300
 ### Passed
 280  
-
 ### Failed
-0  
-
+0
 ### Skipped
-20  
-
+20
 ## Details
 <details>
   <summary>PASSED</summary>
