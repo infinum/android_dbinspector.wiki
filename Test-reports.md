@@ -1,17 +1,12 @@
 
 
-# 18.05.2021. - 00:54
+# 18.05.2021. - 09:16
 ## Duration
-15.623 seconds
+16.897 seconds
 ## Count 
-### Total
-336
-### Passed
-308
-### Failed
-0
-### Skipped
-28
+| Total         | Passed         | Failed         | Failed          |
+|:-------------:|:--------------:|:--------------:|:---------------:|
+| 336 | 306 | 2 | 28 |
 ## Details
 <details>
   <summary>PASSED</summary>
@@ -41,9 +36,7 @@
     * Remove database()
     * Import multiple databases()
     * Browse and collect all databases()
-    * Search database by name()
     * Import a single database()
-    * Import empty list of databases()
     * Copy database()
   * Get trigger per sort(Sort)
     * [1] ASCENDING
@@ -461,6 +454,9 @@
 <details>
   <summary>FAILED</summary>
   
+  * DatabaseViewModel tests
+    * Search database by name()
+    * Import empty list of databases()
 
 </details>
 <details>
